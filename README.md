@@ -8,4 +8,4 @@ Business Analytics student at FAST-NUCES (class of 2027). I work where data meet
 
 **Tools:** Python (pandas, scikit-learn, statsmodels, XGBoost, PyTorch), R, Excel, Git, AI-assisted workflows.
 
-🔗 [Portfolio](https://portfolio-two-nu-lkuvcz13y5.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hassan-ubaid-6831b1212) · hh3538962@gmail.com
+🔗 [Portfolio](https://muhammad-hassan-ubaid.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hassan-ubaid-6831b1212) · hh3538962@gmail.com
